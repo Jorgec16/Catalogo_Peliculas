@@ -1,0 +1,84 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: #333;
+  background-color: #f4f6f9;
+  line-height: 1.6;
+}
+
+header{
+  background: #134c72;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+footer{
+  background: #134c72;
+  color: white;
+  text-align: center;
+  padding: 0.5rem;
+  margin-top:1rem ;
+}
+
+main{
+  padding: 1rem;
+}
+
+.movies-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(18.75rem, 1fr));
+  gap: 1.2rem;
+}
+
+.card{
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.card:hover{
+  transform: scale(1.05);
+}
+.card img{
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+.card-body{
+  padding: 1rem;
+}
+
+.card-body h2{
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.card-body p{
+  font-size: 0.9rem;
+  color:#555;
+}
+
+.card-body button{
+  padding: 0.5rem;
+  border: none;
+  background-color: #185fe3;
+  color: white;
+  border-radius: 0.3rem;
+  cursor: pointer;
+  float: right;
+  margin-bottom: 1rem;
+}
